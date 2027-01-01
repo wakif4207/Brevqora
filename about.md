@@ -153,3 +153,4 @@ The configured quote endpoint returned 10 symbols and accumulated a second snaps
 - 2027-01-01 — Virtualized responsive news rows and added a graceful preview runner, local benchmark and uptime monitor scripts.
 - 2027-01-01 — Documented checklist coverage and infrastructure gaps in docs/pre-production.md. Production and standalone builds passed. The local HTML benchmark completed 160 requests with zero failures (8 concurrent clients, p50 14 ms, p95 33 ms). The one-shot uptime check passed.
 - 2027-01-01 — Updated README with current setup, account modes, caching, virtual lists and local verification commands.
+- Added the five-image Brevqora platform showcase.

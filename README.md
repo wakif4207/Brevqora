@@ -2,6 +2,44 @@
 
 A responsive market intelligence frontend with market charts, news, local profiles and a paper-trading workspace.
 
+## Platform Showcase
+
+Explore Brevqora's responsive interface across light mode, dark mode, and mobile devices.
+
+### Landing Page — Light Mode
+
+A clean market intelligence experience featuring interactive charts and a focused market overview.
+
+![Brevqora Landing Light Mode](docs/images/landing_lightmode.png)
+
+### Landing Page — Dark Mode
+
+A high-contrast dark interface designed for comfortable market exploration.
+
+![Brevqora Landing Dark Mode](docs/images/landing_darkmode.png)
+
+### Trading Dashboard — Light Mode
+
+A unified workspace featuring stock charts, portfolio analytics, watchlists, and paper-trading controls.
+
+![Brevqora Dashboard Light Mode](docs/images/dashboard_lightmode.png)
+
+### Trading Dashboard — Dark Mode
+
+The complete trading workspace with a dark visual theme and clear financial data presentation.
+
+![Brevqora Dashboard Dark Mode](docs/images/dashboard_darkmode.png)
+
+### Mobile Trading Experience
+
+A responsive trading interface with an interactive chart and compact order ticket, designed for smaller screens.
+
+<p align="center">
+  <img src="docs/images/dashboard_phone.png"
+       width="340"
+       alt="Brevqora Mobile Trading Dashboard">
+</p>
+
 ## Run locally
 
 ~~~bash
