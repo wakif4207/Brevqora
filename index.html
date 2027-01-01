@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="description" content="Brevqora brings market intelligence, focused watchlists and portfolio clarity into one modern trading workspace." />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <title>Brevqora — Market intelligence, in focus</title>
+    <script>
+      // Vite serves the source over HTTP. File browsing uses the self-contained build.
+      if (window.location.protocol === 'file:') {
+        window.location.replace(new URL('./standalone.html', window.location.href).href);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

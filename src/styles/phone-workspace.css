@@ -1,0 +1,79 @@
+/* Persistent workspace */
+.workspace-layout { align-items: start; }
+.workspace-content { min-width: 0; }
+.workspace-content > .workspace { width: 100%; margin: 0; }
+.workspace-content .workspace-grid { grid-template-columns: minmax(250px, 5fr) minmax(0, 7fr); }
+.profile-page .signin-panel { width: min(100%, 700px); }
+.profile-page.signin-layout .signin-panel { width: min(100%, 480px); }
+.profile-heading, .photo-editor { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
+.profile-heading h1 { font: 700 clamp(26px, 3vw, 38px)/1.15 var(--font-heading); }
+.profile-heading p { color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
+.profile-avatar { display: inline-grid; place-items: center; width: 26px; height: 26px; flex-shrink: 0; overflow: hidden; border-radius: 50%; background: var(--surface); color: var(--primary); font-weight: 700; font-size: 11px; }
+.profile-avatar.large { width: 72px; height: 72px; font-size: 24px; }
+.profile-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.photo-upload { position: relative; cursor: pointer; }
+.photo-upload input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.photo-upload:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+.signin-panel h2 { font: 600 19px/1.3 var(--font-heading); margin-top: 8px; }
+.animated-price { font: inherit !important; margin: 0 !important; letter-spacing: inherit !important; }
+.animated-price > span:not(.sr-only) { font: inherit; margin: 0; letter-spacing: inherit; }
+.touch-chart { width: 100%; min-width: 0; position: relative; }
+.touch-chart-plot { width: 100%; touch-action: pan-y; border-radius: 8px; }
+.touch-chart-plot:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.touch-chart svg { display: block; overflow: visible; }
+.touch-grid { stroke: var(--border); stroke-width: 1; stroke-dasharray: 3 4; }
+.touch-axis { fill: var(--muted); font: 10px var(--font-data); }
+.touch-crosshair { stroke: var(--primary); stroke-width: 1; stroke-dasharray: 3 3; }
+.touch-readout { position: absolute; top: 0; left: 8px; padding: 3px 7px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); color: var(--ink); font: 500 11px/1.3 var(--font-data); pointer-events: none; }
+.inline-market-detail { background: var(--surface); padding: 14px 10px; border-top: 1px solid var(--border); border-radius: 10px; min-width: 0; }
+.inline-market-detail .panel-heading { align-items: center; }
+.inline-market-detail h2 { font: 600 16px/1.25 var(--font-heading); }
+.inline-market-detail .workspace-price { font-size: 22px; }
+.compact-trade { min-height: 34px; padding: 6px 13px; font-size: 13px; }
+.instrument-item > .instrument-row { border-radius: 8px; }
+@media (min-width: 1051px) {
+  .workspace-layout .dashboard-sidebar { position: sticky; top: 96px; display: grid; }
+}
+@media (max-width: 1050px) {
+  .workspace-layout .dashboard-sidebar { display: flex; flex-wrap: nowrap; overflow-x: auto; position: sticky; top: 80px; z-index: 8; margin-top: 12px; background: var(--panel); }
+  .workspace-layout .dashboard-sidebar a { white-space: nowrap; flex-shrink: 0; }
+}
+@media (max-width: 700px) {
+  .workspace-layout .dashboard-sidebar { top: 68px; margin-top: 5px; border-radius: 12px; padding: 4px; }
+  .workspace-layout .dashboard-sidebar a { padding: 7px 9px; gap: 5px; }
+  .workspace-layout .dashboard-sidebar svg { width: 15px; height: 15px; }
+  .workspace-content .workspace-grid { grid-template-columns: minmax(0,1fr); }
+  .workspace-content > .workspace, .workspace.profile-page { padding-block: 20px 48px; }
+  .list-panel { min-width: 0; }
+  .inline-market-detail .range-controls { margin-top: 8px; }
+  .inline-market-detail .range-controls button { padding: 7px 10px; }
+}
+.workspace-menu-trigger { display: none; }
+@media (max-width: 700px) {
+  .workspace-menu-trigger { position: sticky; top: 68px; z-index: 8; display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 12px; margin-top: 5px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; color: var(--ink); font-size: 14px; font-weight: 600; }
+  .workspace-menu-trigger span { margin-left: auto; color: var(--muted); font-size: 12px; font-weight: 500; }
+  .workspace-drawer { position: fixed; inset: 0 auto 0 0; width: min(290px, 85vw); height: 100dvh; max-height: 100dvh; margin: 0; padding: 16px; border: 0; border-right: 1px solid var(--border); background: var(--panel); color: var(--ink); }
+  .workspace-drawer::backdrop { background: rgba(5,8,17,.52); }
+  .drawer-heading { display: flex; align-items: center; justify-content: space-between; padding: 4px 4px 14px; }
+  .drawer-heading button { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 50%; background: var(--surface); color: var(--ink); }
+  .workspace-drawer .dashboard-sidebar { display: grid; position: static; margin: 0; padding: 0; border: 0; overflow: visible; }
+  .workspace-drawer .sidebar-heading { display: block; }
+  .workspace-drawer .dashboard-sidebar a { padding: 10px 12px; font-size: 14px; }
+}
+
+@media (max-width: 700px) {
+  .workspace-route-markets .workspace-menu-trigger { display: none; }
+}
+
+@media (max-width: 700px) {
+  .dashboard .dashboard-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .dashboard .dashboard-metrics > div { container-type: inline-size; min-width: 0; padding: 10px; display: grid; align-content: start; gap: 5px; }
+  .dashboard .dashboard-metrics small { min-width: 0; font-size: 12px; line-height: 1.35; overflow-wrap: anywhere; }
+  .dashboard .dashboard-metrics strong { min-width: 0; max-width: 100%; margin: 0; font-size: clamp(12px, 12cqw, 21px); line-height: 1.3; letter-spacing: -.055em; overflow-wrap: anywhere; }
+  .dashboard .panel, .dashboard .panel-heading > div { min-width: 0; }
+  .dashboard .panel-heading h2, .dashboard .order-message { overflow-wrap: anywhere; }
+  .dashboard .panel-heading { flex-wrap: wrap; }
+  .dashboard .instrument-row { grid-template-columns: 30px minmax(0, 1fr) minmax(0, auto); gap: 6px; }
+  .dashboard .row-numbers { min-width: 0; font-size: 12px; }
+  .dashboard .hold-button { white-space: normal; overflow-wrap: anywhere; }
+}

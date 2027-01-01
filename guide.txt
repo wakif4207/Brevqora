@@ -1,0 +1,83 @@
+Website name- Brevqora
+website details-
+About Brevqora
+Brevqora is a next-generation stock trading and market intelligence platform built for speed, clarity, and institutional-grade precision. Designed for both active traders and long-term investors, Brevqora strips away the clutter of legacy financial terminals to deliver real-time market data, rapid order execution, and distraction-free portfolio analytics in one unified workspace.
+
+Our Mission
+
+We believe retail and independent investors deserve the same analytical clarity, execution speed, and visual ergonomics as institutional trading desks. Our mission is to make complex market data effortless to read, interpret, and act on—without compromising depth or control.
+
+What Sets Brevqora Apart
+
+• Zero-Clutter Precision: Every chart, watchlist, and order ticket is engineered for instant readability across high-contrast dark and daylight interfaces, letting you focus on price action rather than hunting through menus.
+• Real-Time Market Speed: Built on a low-latency data architecture that delivers live tick updates, crisp technical charting, and seamless execution the moment opportunities emerge.
+• Built for Every Session: Whether you are monitoring pre-market movers at dawn or analyzing multi-year fundamentals at night, Brevqora adapts to your workflow with responsive web and mobile tools.
+• Security & Transparency First: Protected by bank-grade encryption, multi-factor authentication, and transparent fee structures—so you always know where your capital stands.
+
+Our Vision
+
+From first-time investors placing their initial trade to seasoned market participants managing multi-asset watchlists, Brevqora is building the modern standard for personal market access: fast, transparent, and relentlessly focused on the trader.
+
+
+color guidance-
+Light mode (default) : 
+
+
+Primary Canvas	Pure White	#FFFFFF	Clean, authoritative canvas for product showcases and feature grids
+Contrast Band / Hero	Midnight Navy	#061844	Dark deep-blue hero or footer section that creates dramatic visual rhythm
+Secondary Surface	Cool Alabaster	#F1F5F9	Subtle tint for comparison tables, testimonials, and FAQ blocks
+Primary CTA	Vivid Royal Blue	#1D4ED8	Sharp, trustworthy action buttons with #1E3A8A hover state
+Prestige Micro-Accent	Sovereign Amber	#D97706	Used sparingly for "0% Commission" badges, trust ratings, and highlights
+Headlines	Obsidian Slate	#090D16	Deep, ink-black typography for sharp editorial authority
+Body Copy	Graphite Gray	#334155	High-contrast neutral that avoids washed-out readability
+
+
+Dark mode :
+
+
+Page Canvas	Abyssal Ink	#050811	Ultra-deep backdrop that makes glowing elements and cards pop
+Elevated Cards	Deep Sapphire Glass	#0F172A	Pair with a 1px top border in #1E293B for crisp 3D separation
+Primary CTA / Hero	Electric Cyan -> Cobalt	#38BDF8 → #2563EB	High-voltage gradient for "Start Trading" buttons and hero text highlights
+Deep Brand Glow	Luminous Royal	#072A6C	Radial background glow behind hero mockups
+Headlines	Pure White	#FFFFFF	Maximum contrast (19.8:1 ratio) for bold hero statements
+Body Copy	Cool Silver	#CBD5E1	Brighter than standard muted gray so value props read effortlessly
+Market Gain / Loss	Neon Mint / Rose	#10B981 / #F43F5E	Punchy semantic accents for live ticker ribbons
+
+
+Font Guidance-
+
+UI Role	Font Family	Weight & Size	Line Height / Tracking	Why It Works
+Portfolio Balance & Hero	Plus Jakarta Sans	Bold (700) · 28px–32px	1.15 / -0.02em	Modern geometric warmth that feels trustworthy and executive
+Screen & Card Headers	Plus Jakarta Sans	SemiBold (600) · 18px–20px	1.25 / -0.01em	Clean hierarchy without feeling overly rigid
+Tickers & Live Prices	JetBrains Mono	Medium/SemiBold · 15px–18px	1.2 / 0em	Equal-width digits prevent horizontal jitter during live updates
+Body, Labels & News	Inter	Regular/Medium · 14px–16px	1.45 / 0em	High x-height keeps dense watchlists crisp on small screens
+Timestamps & Axis Ticks	Inter (Tabular)	Medium (500) · 11px–12px	1.3 / +0.02em	Crisp micro-copy for chart intervals and order timestamps
+
+Files to must make alongside other essential files -
+Package.json - dependencies and build/run scripts
+gitignore - 
+• docs/ (or screenshots/ / .github/assets/) — Store high-resolution screenshots, screen recordings, or GIFs of your dark and light mode UI here so you can embed them cleanly in your README.md.
+• .github/ — Houses GitHub-specific automation and templates:
+	• .github/workflows/ — Optional CI/CD scripts (e.g., automatically deploying your landing page to GitHub Pages or Vercel on every push).
+	• .github/ISSUE_TEMPLATE/ — Optional templates if others report bugs or request features.
+• README.md (Root file) — The storefront of your project. Include a project banner/screenshot, live demo link, color palette & tech stack overview, and clear setup steps (npm install & npm run dev).
+• LICENSE (Root file) — Tells others how they can use your code (the MIT License is the standard choice for open-source portfolios).
+• .env.example (Root file) — If your trading app uses stock market API keys, commit an empty .env.example showing required variable names while keeping your real .env file hidden in .gitignore.
+• Never commit node_modules/ or dist/: Add both to .gitignore so your repo stays lightweight and fast to clone.
+• Include a Live Preview link: Deploy the site via GitHub Pages or Vercel and paste the live URL into your repository's "About" sidebar and README.md.
+
+
+Recommended Tech Stack Breakdown
+
+
+Layer	Best Tool / Language	Why It Fits Brevqora
+Core Framework	React (with Vite)	Fast hot-reload during development and easy deployment to GitHub Pages or Vercel
+Language	TypeScript (.tsx / .ts)	Prevents bugs when handling live stock prices, decimals, and buy/sell order calculations
+Styling & Themes	Tailwind CSS (v4)	Built-in dark: mode utilities let you map your custom hex codes (#050811, #061844, #38BDF8) cleanly
+Financial Charts	TradingView Lightweight Charts	Ultra-fast, open-source HTML5 canvas library built specifically for candlestick and area stock charts
+Icons	Lucide React	Crisp, thin-stroke SVG icons for arrows (▲/▼), search bars, and theme toggles
+
+
+
+
+

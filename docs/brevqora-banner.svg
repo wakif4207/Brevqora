@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Brevqora market intelligence in focus">
+  <rect width="1200" height="320" fill="#061844"/>
+  <g stroke="#243B67" stroke-width="1">
+    <path d="M650 55h500M650 105h500M650 155h500M650 205h500M650 255h500"/>
+    <path d="M700 30v260M800 30v260M900 30v260M1000 30v260M1100 30v260"/>
+  </g>
+  <path d="m650 239 32-17 25 9 34-37 26 12 34-31 30 8 28-30 22 11 33-38 28 14 32-35 25 9 31-33 29 8 36-40 35 11" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="64" y="59" width="48" height="48" rx="12" fill="#1D4ED8"/>
+  <path d="M76 71h16l8 7-6 5 6 6-8 6H76V71Zm7 6v5h8l3-2-3-3h-8Zm0 11v3h8l3-2-3-1h-8Z" fill="#fff"/>
+  <text x="128" y="96" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700">Brevqora</text>
+  <text x="64" y="176" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">Market intelligence,</text>
+  <text x="64" y="227" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">in focus.</text>
+  <text x="65" y="270" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="18">Stock trading and market intelligence</text>
+</svg>
